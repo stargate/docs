@@ -21,3 +21,6 @@ results that the table already exists.
 
 | Hellox21_ | "Hello!" | insertHellox21_
 |===
+
+The same conventions apply to column names. A column whose name contains two words separated by an underscore, such as `first_name`, must be referenced in GraphQL queries in camelCase, as `firstName`.
+
